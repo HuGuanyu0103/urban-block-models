@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.bak
+*.dwl
+*.dwl2
+*.skb
+.env
+.env.*

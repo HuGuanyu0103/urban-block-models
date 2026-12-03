@@ -1,0 +1,1087 @@
+{
+  "source": "1107.skp",
+  "building_groups": 164,
+  "protected_buildings": 46,
+  "detailed_buildings": 118,
+  "unchanged_groups": [
+    {
+      "pid": 40472,
+      "name": "建筑001｜2D0D4｜2层",
+      "protected": true,
+      "sha256": "01d3909c1392ae76310fa5a3f352c149807ba7c0a07f091871866aa7c06712a9",
+      "unchanged": true
+    },
+    {
+      "pid": 40474,
+      "name": "建筑003｜2D63C｜1层",
+      "protected": true,
+      "sha256": "3cdcc487931370b10a714aae33796fba300e3f64ed7cf591592edc7a4cfa1d91",
+      "unchanged": true
+    },
+    {
+      "pid": 40475,
+      "name": "建筑004｜2DA31｜1层",
+      "protected": true,
+      "sha256": "d4b943d7d11bb430c216f047bed3421a2a06291df17d1257f3769befcbc824a8",
+      "unchanged": true
+    },
+    {
+      "pid": 40476,
+      "name": "建筑005｜2D6A6｜1层",
+      "protected": true,
+      "sha256": "7d759a2b59685b43563b815745264e9c53daf625e42c3f765a341f5bd12c18f5",
+      "unchanged": true
+    },
+    {
+      "pid": 40478,
+      "name": "建筑007｜2D6C3｜1层",
+      "protected": true,
+      "sha256": "0e088c9358f49984786d550eaf2fe63f30a97be0f583c8f67b3b64ee9caa5832",
+      "unchanged": true
+    },
+    {
+      "pid": 40481,
+      "name": "建筑010｜2D824｜2层",
+      "protected": true,
+      "sha256": "dfc5b6a820f728118c2376c561e1735d000ff0bc7ef3bd14901073690389b732",
+      "unchanged": true
+    },
+    {
+      "pid": 40484,
+      "name": "建筑013｜2D767｜1层",
+      "protected": true,
+      "sha256": "cf2ce4798904fda6fcb7f7ea72bfecd2c7dc1d0b08064ec0df44f435bf7fc311",
+      "unchanged": true
+    },
+    {
+      "pid": 40485,
+      "name": "建筑014｜2D797｜1层",
+      "protected": true,
+      "sha256": "8ff80947f11882075d9c6b2479ddd31efab417aacc2af718b6c05684fc3dfe91",
+      "unchanged": true
+    },
+    {
+      "pid": 40496,
+      "name": "建筑025｜2D561｜1层",
+      "protected": true,
+      "sha256": "49ecc6a87819758bc278f77c97d7b4c2187472f665e292bf8e800774e0980337",
+      "unchanged": true
+    },
+    {
+      "pid": 40497,
+      "name": "建筑026｜2D654｜1层",
+      "protected": true,
+      "sha256": "58afd41a23f4ea031d805b727076b53ac4584795212fee2395dfc545a5b2bd15",
+      "unchanged": true
+    },
+    {
+      "pid": 40498,
+      "name": "建筑027｜2D578｜1层",
+      "protected": true,
+      "sha256": "b3a2868bd8669b72996f6752ad896cb4f1770de5d313082d9f30d07d2aa511ec",
+      "unchanged": true
+    },
+    {
+      "pid": 40500,
+      "name": "建筑029｜2D5F1｜1层",
+      "protected": true,
+      "sha256": "587eb184365d20ab77499cc246a9510a7d30e06e06eb831480f55740dad4b0db",
+      "unchanged": true
+    },
+    {
+      "pid": 40503,
+      "name": "建筑032｜2D748｜1层",
+      "protected": true,
+      "sha256": "1c76e7fb09a29ac91ab6a233f0e69681a3f7b56b9a808ee3765b5ad6a194e57e",
+      "unchanged": true
+    },
+    {
+      "pid": 40505,
+      "name": "建筑034｜2D787｜1层",
+      "protected": true,
+      "sha256": "0c391a3ba24552c21f6d5e1e1d3069e06e05cc12e01d2c10149af15e5e04e005",
+      "unchanged": true
+    },
+    {
+      "pid": 40506,
+      "name": "建筑035｜30DA0｜1层",
+      "protected": true,
+      "sha256": "2477c83b1ed63bd3a58e7ba38c446bebfb5ff3be96aa5c36f65d2892f6c11537",
+      "unchanged": true
+    },
+    {
+      "pid": 40507,
+      "name": "建筑036｜2D68F｜1层",
+      "protected": true,
+      "sha256": "2c5574a04327b64dbc133e75804f10cfd1c9384f0639674d500a573eac3fd712",
+      "unchanged": true
+    },
+    {
+      "pid": 40509,
+      "name": "建筑038｜2D681｜1层",
+      "protected": true,
+      "sha256": "3a370548831ba8b9cd61d189e9462d21a133e7f124ae3878856fc8970e081e1a",
+      "unchanged": true
+    },
+    {
+      "pid": 40510,
+      "name": "建筑039｜2CCBB｜1层",
+      "protected": true,
+      "sha256": "221b247ba0575c588460560f0a4fe62014aa6016fc241a006387eb60afcc7350",
+      "unchanged": true
+    },
+    {
+      "pid": 40515,
+      "name": "建筑044｜2D62F｜1层",
+      "protected": true,
+      "sha256": "35c40acd387f0ceaf9b197536a64ff729582f56eb61715ed49db74fe21cd6353",
+      "unchanged": true
+    },
+    {
+      "pid": 40519,
+      "name": "建筑048｜2D7A9｜1层",
+      "protected": true,
+      "sha256": "aa34691186e5c6fb6a8a59c0ca9b0685c880c18bd2a330c158c02b603a9582bf",
+      "unchanged": true
+    },
+    {
+      "pid": 40521,
+      "name": "建筑050｜2D5F8｜1层",
+      "protected": true,
+      "sha256": "6ba92ca69bf6e62652486094e2ed345e6f1b1ccb5a63fb701f267bf17fd8546f",
+      "unchanged": true
+    },
+    {
+      "pid": 40522,
+      "name": "建筑051｜2D78D｜1层",
+      "protected": true,
+      "sha256": "2f6d2dd9f088651aab0e5614ab655f78b3b58c3ed691649a4b0cefdb6c849b4e",
+      "unchanged": true
+    },
+    {
+      "pid": 40529,
+      "name": "建筑058｜2D6BD｜2层",
+      "protected": true,
+      "sha256": "a3ad500591a746882fef1eba690ff7602f9acc6f2e37fc1c5daf2c26b49053c1",
+      "unchanged": true
+    },
+    {
+      "pid": 40532,
+      "name": "建筑061｜2CD94｜1层",
+      "protected": true,
+      "sha256": "4ec5455493b6cbe55a3d7a0375d9291dbb00f6e598c3fc59da48726c3d31a4e8",
+      "unchanged": true
+    },
+    {
+      "pid": 40544,
+      "name": "建筑073｜2D7B2｜2层",
+      "protected": true,
+      "sha256": "f0c118bbcb88b2c874fc28dbb547cf1918a2708ee2f7f2396fd98747004ce4eb",
+      "unchanged": true
+    },
+    {
+      "pid": 40547,
+      "name": "建筑076｜2D620｜1层",
+      "protected": true,
+      "sha256": "e489f3d13d81c1275cda6c65fe6d00233c3d867a94db3492ecb4e9ce15ad03cd",
+      "unchanged": true
+    },
+    {
+      "pid": 40552,
+      "name": "建筑081｜2D842｜1层",
+      "protected": true,
+      "sha256": "ba79f9e48c6d8131061a7001361f53d5aeb898618c50d30d529fdc36ed735da8",
+      "unchanged": true
+    },
+    {
+      "pid": 40553,
+      "name": "建筑082｜30DA8｜1层",
+      "protected": true,
+      "sha256": "e3cc0264779ecba3664af837ff365de4ba9a452666343381389ae7d2685af002",
+      "unchanged": true
+    },
+    {
+      "pid": 40556,
+      "name": "建筑085｜2DA39｜4层",
+      "protected": true,
+      "sha256": "fb581c5157a281ea620190944a1072cd5769e8422017bea44a5e8ac75e5e0a7a",
+      "unchanged": true
+    },
+    {
+      "pid": 40557,
+      "name": "建筑086｜2D6C9｜1层",
+      "protected": true,
+      "sha256": "71eae8a1b9b7112f08e3e2b81f24c37820d10c087da62a754b7d60cbb87b3ca2",
+      "unchanged": true
+    },
+    {
+      "pid": 40559,
+      "name": "建筑088｜2D538｜2层",
+      "protected": true,
+      "sha256": "99bb64a0b1bfec8ddac9cb4b150c1401fadd0bdaa7cccb6ae5d14f3fd2cbc296",
+      "unchanged": true
+    },
+    {
+      "pid": 40560,
+      "name": "建筑089｜2D607｜2层",
+      "protected": true,
+      "sha256": "d0a8a8740ee261cf939213d6ed396378470b299f79739a0ef5b57890b8473ddc",
+      "unchanged": true
+    },
+    {
+      "pid": 40564,
+      "name": "建筑093｜2DA09｜2层",
+      "protected": true,
+      "sha256": "463aba273876048d86750b00853a70e6f33e59f9629b67ea595fcc8f3739e317",
+      "unchanged": true
+    },
+    {
+      "pid": 40566,
+      "name": "建筑095｜2DA1D｜2层",
+      "protected": true,
+      "sha256": "5a9188f197166bfab5f7874a6e60aa6dc09f45f913a7591bb2c59678e10cfc88",
+      "unchanged": true
+    },
+    {
+      "pid": 40570,
+      "name": "建筑099｜2D531｜2层",
+      "protected": true,
+      "sha256": "0e4b630e699e93720b2e605b8ca854d353583c6247b4fba41fe675e7dab3422f",
+      "unchanged": true
+    },
+    {
+      "pid": 40574,
+      "name": "建筑103｜2D696｜2层",
+      "protected": true,
+      "sha256": "7beb18395abae8ba0b4c0fcd320d8da2b0546285a539d81d0c2ed06a45ce1c2c",
+      "unchanged": true
+    },
+    {
+      "pid": 40576,
+      "name": "建筑105｜2D671｜2层",
+      "protected": true,
+      "sha256": "a4ee8064b50eae26d0a54e1f2ac6d6306064ecb6cb146fe03176246156441509",
+      "unchanged": true
+    },
+    {
+      "pid": 40577,
+      "name": "建筑106｜2D833｜2层",
+      "protected": true,
+      "sha256": "df03da2cb61638ceab42b654ffeb722fcf5f4f813fa26a41270b894a8300180e",
+      "unchanged": true
+    },
+    {
+      "pid": 40578,
+      "name": "建筑107｜2D83C｜2层",
+      "protected": true,
+      "sha256": "89f7f003f6669a1a952a4735523579a5a109f4830deffe7de94d639300889945",
+      "unchanged": true
+    },
+    {
+      "pid": 40579,
+      "name": "建筑108｜2D6B3｜1层",
+      "protected": true,
+      "sha256": "e393ba374d98d535cbd285e59f60b708f2aa4651d98014e11ea60f8c048fa872",
+      "unchanged": true
+    },
+    {
+      "pid": 40581,
+      "name": "建筑110｜2D662｜2层",
+      "protected": true,
+      "sha256": "7f8bfd42d5eeef0f6a7d3ace28c40bfd17a1cf34d74745be429bfde0b48d395b",
+      "unchanged": true
+    },
+    {
+      "pid": 40583,
+      "name": "建筑112｜2D0C6｜2层",
+      "protected": true,
+      "sha256": "7d46cdbf2b0c067366053fad8d63fba571b520070704f1d7f9909ea7f35e1c3a",
+      "unchanged": true
+    },
+    {
+      "pid": 40587,
+      "name": "建筑116｜2D82B｜2层",
+      "protected": true,
+      "sha256": "8452bb22dd9012f1e0ac09972a2e8758d22d3b431a3c051e5b8043f83c977ea0",
+      "unchanged": true
+    },
+    {
+      "pid": 40588,
+      "name": "建筑117｜2D558｜3层",
+      "protected": true,
+      "sha256": "a3c6a2e599c356e201e2f93a73f71226743b112eb917409460e9e098221ec9df",
+      "unchanged": true
+    },
+    {
+      "pid": 40602,
+      "name": "建筑131｜2D4EF｜3层",
+      "protected": true,
+      "sha256": "6e35239aa99a8c15b544550d0138f61cb0cc484435989c8361fd5d908cd5fae4",
+      "unchanged": true
+    },
+    {
+      "pid": 40624,
+      "name": "建筑153｜3180D｜2层",
+      "protected": true,
+      "sha256": "f3e40b58d0e6f47805a200efdc16f85f26e84e2258028894838a2781ed1fd79c",
+      "unchanged": true
+    },
+    {
+      "pid": 40635,
+      "name": "场地细节",
+      "protected": false,
+      "sha256": "3bf8751a53418f00d4dc35c21544ce7f03082c5a89019a491b41af6fcf62ea64",
+      "unchanged": true
+    },
+    {
+      "pid": 40636,
+      "name": "绿地1",
+      "protected": false,
+      "sha256": "50e891a213986f0702e7378940b3588f5aef4618a6df22dfb0c81ed036ee3147",
+      "unchanged": true
+    },
+    {
+      "pid": 40637,
+      "name": "绿地2",
+      "protected": false,
+      "sha256": "41ddbf4ef847f9def21843b5084d0a4161745af7215c8aa791618cd41e0bceb6",
+      "unchanged": true
+    },
+    {
+      "pid": 40638,
+      "name": "绿地3",
+      "protected": false,
+      "sha256": "f180fe7877a533b5cfd99bb5e6183f9db26b723ca5f0403f4cd22d76a8abafee",
+      "unchanged": true
+    },
+    {
+      "pid": 40639,
+      "name": "绿地4",
+      "protected": false,
+      "sha256": "be8b4f219de20b4a729f3592a1091523bb78ff692b17ea9221bf35ea7f32daac",
+      "unchanged": true
+    },
+    {
+      "pid": 40640,
+      "name": "绿地5",
+      "protected": false,
+      "sha256": "d85da21091725cc971b4e82aa3d10d1315d8a0c7ae3ad3db20b5ea6f318ce7cf",
+      "unchanged": true
+    },
+    {
+      "pid": 40641,
+      "name": "绿地6",
+      "protected": false,
+      "sha256": "033c0cc2b445d634010ebe9948419b077b24ad3162426ae36027998ee8839361",
+      "unchanged": true
+    },
+    {
+      "pid": 40642,
+      "name": "绿地7",
+      "protected": false,
+      "sha256": "87dd311467e72e0dade274bfa6458a1dcae7b971bbed556a426b5fbbba40fe90",
+      "unchanged": true
+    },
+    {
+      "pid": 40643,
+      "name": "绿地8",
+      "protected": false,
+      "sha256": "dad50bfaf4196f9813e9febae35935568c3e2e2698f9bbeff6a8cdff974bbdf6",
+      "unchanged": true
+    },
+    {
+      "pid": 40644,
+      "name": "绿地9",
+      "protected": false,
+      "sha256": "34bab1ef86e3d10672ea5672a7ac433540313785ff1ce325aa8c4f63e840ea2f",
+      "unchanged": true
+    },
+    {
+      "pid": 40645,
+      "name": "绿地10",
+      "protected": false,
+      "sha256": "756c11c500b593db066989de2c1cba56c40484466ef4b8cffe475a2b12fe35be",
+      "unchanged": true
+    },
+    {
+      "pid": 40646,
+      "name": "绿地11",
+      "protected": false,
+      "sha256": "17b155e0beb6dd7e9b9e6853d506d0f6b6e279a4388541bfa9baa014b626e630",
+      "unchanged": true
+    },
+    {
+      "pid": 40647,
+      "name": "绿地12",
+      "protected": false,
+      "sha256": "c1f99d265d6beadebeac8dea119ca4c2fdb988f5ee071373dbbae65b53ee6e6c",
+      "unchanged": true
+    },
+    {
+      "pid": 40648,
+      "name": "绿地13",
+      "protected": false,
+      "sha256": "c27097d13d6872e3546d70cd7a0206ce1127be6380e31e0deb81e96eb8dbd58c",
+      "unchanged": true
+    },
+    {
+      "pid": 40649,
+      "name": "绿地14",
+      "protected": false,
+      "sha256": "c8b769da6027d325431312e54179c47d92d64be461683c14a4ed8a68da08953c",
+      "unchanged": true
+    },
+    {
+      "pid": 40650,
+      "name": "绿地15",
+      "protected": false,
+      "sha256": "a2e3d3449e0f994696da0d570b5e7ffb02ad23b4b2731acb8279e7a1794bb842",
+      "unchanged": true
+    },
+    {
+      "pid": 40651,
+      "name": "绿地16",
+      "protected": false,
+      "sha256": "33c54c3e5a31b2830abd61068598c179117df5f77129b46b7d61da174ada913a",
+      "unchanged": true
+    },
+    {
+      "pid": 40652,
+      "name": "绿地17",
+      "protected": false,
+      "sha256": "41d014851f195b1393884154246219156669f024aec0637e6c0a45a1698d0100",
+      "unchanged": true
+    },
+    {
+      "pid": 40653,
+      "name": "绿地18",
+      "protected": false,
+      "sha256": "97875cc5954a884c27f8a8d01f2ceba7b721041575964ceee0cf67e44270126e",
+      "unchanged": true
+    },
+    {
+      "pid": 40654,
+      "name": "绿地19",
+      "protected": false,
+      "sha256": "60516a8d92566841c0f43f8dc2a3a5d6383bc1cfb56b2948f26f0990d069cca4",
+      "unchanged": true
+    },
+    {
+      "pid": 40655,
+      "name": "绿地20",
+      "protected": false,
+      "sha256": "342c4173947e6113de745aa353041587ca2921b6854917a41a7dd8b826470989",
+      "unchanged": true
+    },
+    {
+      "pid": 91484,
+      "name": "",
+      "protected": false,
+      "sha256": "f23a329939eb24788e35dd24306b2a19093ae10c6b8675f39b61c542c10d7935",
+      "unchanged": true
+    }
+  ],
+  "original_building_faces_and_edges_preserved": true,
+  "original_transforms_preserved": true,
+  "new_faces": 51262,
+  "invalid_faces": [],
+  "protected_area_intrusions": [],
+  "roof_edge_checks": [
+    {
+      "pid": 40473,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40477,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40479,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40480,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40482,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40483,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40486,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40487,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40488,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40489,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40490,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40491,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40492,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40493,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40494,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40495,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40499,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40501,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40502,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40504,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40508,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40511,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40512,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40513,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40514,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40516,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40517,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40518,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40520,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40523,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40524,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40525,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40526,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40527,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40528,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40530,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40531,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40533,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40534,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40535,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40536,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40537,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40538,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40539,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40540,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40541,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40542,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40543,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40545,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40546,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40548,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40549,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40550,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40551,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40555,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40558,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40561,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40562,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40563,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40565,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40567,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40568,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40569,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40571,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40572,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40573,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40575,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40580,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40582,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40584,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40585,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40586,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40589,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40590,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40591,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40592,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40593,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40594,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40595,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40596,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40597,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40598,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40599,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40601,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40603,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40604,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40605,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40606,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40607,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40608,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40610,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40611,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40613,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40614,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40615,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40616,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40617,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40618,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40619,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40620,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40621,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40622,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40623,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40625,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40626,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40627,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40628,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40629,
+      "roof": "四坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40630,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40631,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 92455,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 93425,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 95543,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 95588,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 95653,
+      "roof": "双坡屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 96862,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 40554,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    },
+    {
+      "pid": 98579,
+      "roof": "平屋顶｜屋面细化",
+      "bad_edges": 0
+    }
+  ],
+  "roof_type_counts": {
+    "平屋顶": 106,
+    "双坡屋顶": 11,
+    "四坡屋顶": 1
+  },
+  "inference_disclosed": true
+}

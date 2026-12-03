@@ -1,0 +1,1747 @@
+[
+  {
+    "file": "window-fix/district-window-fixed.skp",
+    "options": {
+      "AmbientOcclusion": {
+        "type": 6,
+        "value": false
+      },
+      "AmbientOcclusionColor": {
+        "type": 7,
+        "value": null
+      },
+      "AmbientOcclusionColorEnabled": {
+        "type": 6,
+        "value": false
+      },
+      "AmbientOcclusionDistance": {
+        "type": 4,
+        "value": null
+      },
+      "AmbientOcclusionIntensity": {
+        "type": 4,
+        "value": null
+      },
+      "AmbientOcclusionMultiplier": {
+        "type": 4,
+        "value": null
+      },
+      "BackgroundColor": {
+        "type": 7,
+        "value": null
+      },
+      "BandColor": {
+        "type": 7,
+        "value": null
+      },
+      "ConstructionColor": {
+        "type": 7,
+        "value": null
+      },
+      "DepthQueWidth": {
+        "type": 3,
+        "value": 4
+      },
+      "DisplayColorByLayer": {
+        "type": 6,
+        "value": false
+      },
+      "DisplayDims": {
+        "type": 6,
+        "value": true
+      },
+      "DisplayFog": {
+        "type": 6,
+        "value": false
+      },
+      "DisplayInstanceAxes": {
+        "type": 6,
+        "value": false
+      },
+      "DisplaySectionCuts": {
+        "type": 6,
+        "value": true
+      },
+      "DisplaySectionPlanes": {
+        "type": 6,
+        "value": true
+      },
+      "DisplaySketchAxes": {
+        "type": 6,
+        "value": true
+      },
+      "DisplayText": {
+        "type": 6,
+        "value": true
+      },
+      "DisplayWatermarks": {
+        "type": 6,
+        "value": true
+      },
+      "DrawBackEdges": {
+        "type": 6,
+        "value": false
+      },
+      "DrawDepthQue": {
+        "type": 6,
+        "value": false
+      },
+      "DrawGround": {
+        "type": 6,
+        "value": false
+      },
+      "DrawHidden": {
+        "type": 6,
+        "value": false
+      },
+      "DrawHiddenGeometry": {
+        "type": 6,
+        "value": false
+      },
+      "DrawHiddenObjects": {
+        "type": 6,
+        "value": false
+      },
+      "DrawHorizon": {
+        "type": 6,
+        "value": false
+      },
+      "DrawLineEnds": {
+        "type": 6,
+        "value": false
+      },
+      "DrawProfilesOnly": {
+        "type": 6,
+        "value": false
+      },
+      "DrawSilhouettes": {
+        "type": 6,
+        "value": true
+      },
+      "DrawUnderground": {
+        "type": 6,
+        "value": true
+      },
+      "EdgeColorMode": {
+        "type": 3,
+        "value": 1
+      },
+      "EdgeDisplayMode": {
+        "type": 3,
+        "value": 1
+      },
+      "EdgeType": {
+        "type": 3,
+        "value": 0
+      },
+      "ExtendLines": {
+        "type": 6,
+        "value": false
+      },
+      "FaceBackColor": {
+        "type": 7,
+        "value": null
+      },
+      "FaceFrontColor": {
+        "type": 7,
+        "value": null
+      },
+      "FogColor": {
+        "type": 7,
+        "value": null
+      },
+      "FogEndDist": {
+        "type": 5,
+        "value": null
+      },
+      "FogStartDist": {
+        "type": 5,
+        "value": null
+      },
+      "FogUseBkColor": {
+        "type": 6,
+        "value": true
+      },
+      "ForegroundColor": {
+        "type": 7,
+        "value": null
+      },
+      "GroundColor": {
+        "type": 7,
+        "value": null
+      },
+      "GroundTransparency": {
+        "type": 3,
+        "value": 50
+      },
+      "HideConstructionGeometry": {
+        "type": 6,
+        "value": false
+      },
+      "HighlightColor": {
+        "type": 7,
+        "value": null
+      },
+      "HorizonColor": {
+        "type": 7,
+        "value": null
+      },
+      "InactiveFade": {
+        "type": 5,
+        "value": null
+      },
+      "InactiveHidden": {
+        "type": 6,
+        "value": false
+      },
+      "InstanceFade": {
+        "type": 5,
+        "value": null
+      },
+      "InstanceHidden": {
+        "type": 6,
+        "value": false
+      },
+      "JitterEdges": {
+        "type": 6,
+        "value": false
+      },
+      "LineEndWidth": {
+        "type": 3,
+        "value": 5
+      },
+      "LineExtension": {
+        "type": 3,
+        "value": 8
+      },
+      "LockedColor": {
+        "type": 7,
+        "value": null
+      },
+      "MaterialTransparency": {
+        "type": 6,
+        "value": true
+      },
+      "ModelTransparency": {
+        "type": 6,
+        "value": false
+      },
+      "RenderMode": {
+        "type": 3,
+        "value": 2
+      },
+      "SectionActiveColor": {
+        "type": 7,
+        "value": null
+      },
+      "SectionCutDrawEdges": {
+        "type": 6,
+        "value": true
+      },
+      "SectionCutFilled": {
+        "type": 6,
+        "value": false
+      },
+      "SectionCutWidth": {
+        "type": 3,
+        "value": 4
+      },
+      "SectionDefaultCutColor": {
+        "type": 7,
+        "value": null
+      },
+      "SectionDefaultFillColor": {
+        "type": 7,
+        "value": null
+      },
+      "SectionInactiveColor": {
+        "type": 7,
+        "value": null
+      },
+      "ShowViewName": {
+        "type": 6,
+        "value": true
+      },
+      "SilhouetteWidth": {
+        "type": 3,
+        "value": 3
+      },
+      "SkyColor": {
+        "type": 7,
+        "value": null
+      },
+      "Texture": {
+        "type": 6,
+        "value": true
+      },
+      "TransparencySort": {
+        "type": 3,
+        "value": 0
+      }
+    },
+    "ground": [
+      {
+        "name": "场地细节",
+        "inherited": null,
+        "back_materials": []
+      },
+      {
+        "name": "绿地1",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地2",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地3",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地4",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地5",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地6",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地7",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地8",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地9",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地10",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地11",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地12",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地13",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地14",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地15",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地16",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地17",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地18",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地19",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地20",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "",
+        "inherited": null,
+        "back_materials": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "file": "site-detail/district-site-detailed.skp",
+    "options": {
+      "AmbientOcclusion": {
+        "type": 6,
+        "value": false
+      },
+      "AmbientOcclusionColor": {
+        "type": 7,
+        "value": null
+      },
+      "AmbientOcclusionColorEnabled": {
+        "type": 6,
+        "value": false
+      },
+      "AmbientOcclusionDistance": {
+        "type": 4,
+        "value": null
+      },
+      "AmbientOcclusionIntensity": {
+        "type": 4,
+        "value": null
+      },
+      "AmbientOcclusionMultiplier": {
+        "type": 4,
+        "value": null
+      },
+      "BackgroundColor": {
+        "type": 7,
+        "value": null
+      },
+      "BandColor": {
+        "type": 7,
+        "value": null
+      },
+      "ConstructionColor": {
+        "type": 7,
+        "value": null
+      },
+      "DepthQueWidth": {
+        "type": 3,
+        "value": 4
+      },
+      "DisplayColorByLayer": {
+        "type": 6,
+        "value": false
+      },
+      "DisplayDims": {
+        "type": 6,
+        "value": true
+      },
+      "DisplayFog": {
+        "type": 6,
+        "value": false
+      },
+      "DisplayInstanceAxes": {
+        "type": 6,
+        "value": false
+      },
+      "DisplaySectionCuts": {
+        "type": 6,
+        "value": true
+      },
+      "DisplaySectionPlanes": {
+        "type": 6,
+        "value": true
+      },
+      "DisplaySketchAxes": {
+        "type": 6,
+        "value": true
+      },
+      "DisplayText": {
+        "type": 6,
+        "value": true
+      },
+      "DisplayWatermarks": {
+        "type": 6,
+        "value": true
+      },
+      "DrawBackEdges": {
+        "type": 6,
+        "value": false
+      },
+      "DrawDepthQue": {
+        "type": 6,
+        "value": false
+      },
+      "DrawGround": {
+        "type": 6,
+        "value": false
+      },
+      "DrawHidden": {
+        "type": 6,
+        "value": false
+      },
+      "DrawHiddenGeometry": {
+        "type": 6,
+        "value": false
+      },
+      "DrawHiddenObjects": {
+        "type": 6,
+        "value": false
+      },
+      "DrawHorizon": {
+        "type": 6,
+        "value": false
+      },
+      "DrawLineEnds": {
+        "type": 6,
+        "value": false
+      },
+      "DrawProfilesOnly": {
+        "type": 6,
+        "value": false
+      },
+      "DrawSilhouettes": {
+        "type": 6,
+        "value": true
+      },
+      "DrawUnderground": {
+        "type": 6,
+        "value": true
+      },
+      "EdgeColorMode": {
+        "type": 3,
+        "value": 1
+      },
+      "EdgeDisplayMode": {
+        "type": 3,
+        "value": 1
+      },
+      "EdgeType": {
+        "type": 3,
+        "value": 0
+      },
+      "ExtendLines": {
+        "type": 6,
+        "value": false
+      },
+      "FaceBackColor": {
+        "type": 7,
+        "value": null
+      },
+      "FaceFrontColor": {
+        "type": 7,
+        "value": null
+      },
+      "FogColor": {
+        "type": 7,
+        "value": null
+      },
+      "FogEndDist": {
+        "type": 5,
+        "value": null
+      },
+      "FogStartDist": {
+        "type": 5,
+        "value": null
+      },
+      "FogUseBkColor": {
+        "type": 6,
+        "value": true
+      },
+      "ForegroundColor": {
+        "type": 7,
+        "value": null
+      },
+      "GroundColor": {
+        "type": 7,
+        "value": null
+      },
+      "GroundTransparency": {
+        "type": 3,
+        "value": 50
+      },
+      "HideConstructionGeometry": {
+        "type": 6,
+        "value": false
+      },
+      "HighlightColor": {
+        "type": 7,
+        "value": null
+      },
+      "HorizonColor": {
+        "type": 7,
+        "value": null
+      },
+      "InactiveFade": {
+        "type": 5,
+        "value": null
+      },
+      "InactiveHidden": {
+        "type": 6,
+        "value": false
+      },
+      "InstanceFade": {
+        "type": 5,
+        "value": null
+      },
+      "InstanceHidden": {
+        "type": 6,
+        "value": false
+      },
+      "JitterEdges": {
+        "type": 6,
+        "value": false
+      },
+      "LineEndWidth": {
+        "type": 3,
+        "value": 5
+      },
+      "LineExtension": {
+        "type": 3,
+        "value": 8
+      },
+      "LockedColor": {
+        "type": 7,
+        "value": null
+      },
+      "MaterialTransparency": {
+        "type": 6,
+        "value": true
+      },
+      "ModelTransparency": {
+        "type": 6,
+        "value": false
+      },
+      "RenderMode": {
+        "type": 3,
+        "value": 2
+      },
+      "SectionActiveColor": {
+        "type": 7,
+        "value": null
+      },
+      "SectionCutDrawEdges": {
+        "type": 6,
+        "value": true
+      },
+      "SectionCutFilled": {
+        "type": 6,
+        "value": false
+      },
+      "SectionCutWidth": {
+        "type": 3,
+        "value": 4
+      },
+      "SectionDefaultCutColor": {
+        "type": 7,
+        "value": null
+      },
+      "SectionDefaultFillColor": {
+        "type": 7,
+        "value": null
+      },
+      "SectionInactiveColor": {
+        "type": 7,
+        "value": null
+      },
+      "ShowViewName": {
+        "type": 6,
+        "value": true
+      },
+      "SilhouetteWidth": {
+        "type": 3,
+        "value": 3
+      },
+      "SkyColor": {
+        "type": 7,
+        "value": null
+      },
+      "Texture": {
+        "type": 6,
+        "value": true
+      },
+      "TransparencySort": {
+        "type": 3,
+        "value": 0
+      }
+    },
+    "ground": [
+      {
+        "name": "场地细节",
+        "inherited": null,
+        "back_materials": []
+      },
+      {
+        "name": "绿地1",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地2",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地3",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地4",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地5",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地6",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地7",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地8",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地9",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地10",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地11",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地12",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地13",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地14",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地15",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地16",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地17",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地18",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地19",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "绿地20",
+        "inherited": null,
+        "back_materials": [
+          "green"
+        ]
+      },
+      {
+        "name": "",
+        "inherited": null,
+        "back_materials": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "name": "院墙01-1｜原CAD双线",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap"
+        ]
+      },
+      {
+        "name": "院墙02-1｜原CAD双线",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap"
+        ]
+      },
+      {
+        "name": "院墙03-1｜原CAD双线",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap"
+        ]
+      },
+      {
+        "name": "院墙04-1｜原CAD双线",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap"
+        ]
+      },
+      {
+        "name": "院墙05-1｜原CAD双线",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap"
+        ]
+      },
+      {
+        "name": "院墙06-1｜原CAD双线",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap"
+        ]
+      },
+      {
+        "name": "院墙07-1｜原CAD双线",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-door",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap"
+        ]
+      },
+      {
+        "name": "院墙08-1｜原CAD双线",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-wall",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-base",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap",
+          "场地风貌-cap"
+        ]
+      },
+      {
+        "name": "场地边缘栏杆｜原CAD线型",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal",
+          "场地风貌-metal"
+        ]
+      },
+      {
+        "name": "院落01｜现有围合空间",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court"
+        ]
+      },
+      {
+        "name": "院落02｜现有围合空间",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court"
+        ]
+      },
+      {
+        "name": "院落03｜现有围合空间",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court"
+        ]
+      },
+      {
+        "name": "院落04｜现有围合空间",
+        "inherited": null,
+        "back_materials": [
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court",
+          "场地风貌-court"
+        ]
+      }
+    ]
+  }
+]

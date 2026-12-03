@@ -1,0 +1,19 @@
+{
+  "unified_facade_violations": [],
+  "per_building_wall_material": {
+    "wall_warm": 9,
+    "wall_cement": 11,
+    "wall": 10,
+    "wall_brick": 8,
+    "wall_blue": 1,
+    "wall_pink": 2
+  },
+  "roof_flat_faces": 258,
+  "sloped_roof_faces": {
+    "roof_tile_red": 33,
+    "roof_metal": 125,
+    "roof_tile_dark": 56,
+    "roof_tile_light": 32
+  },
+  "non_target_material_changes": []
+}

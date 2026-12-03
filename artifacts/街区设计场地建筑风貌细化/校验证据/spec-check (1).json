@@ -1,0 +1,24 @@
+{
+  "target_buildings": 41,
+  "boundary_overlap_buildings_unchanged": 5,
+  "surrounding_buildings_unchanged": 118,
+  "counts": {
+    "windows": 576,
+    "doors": 51,
+    "canopies": 46,
+    "shopfronts": 5,
+    "stairs": 5
+  },
+  "roof_types": {
+    "平屋顶": 27,
+    "双坡屋顶": 58,
+    "四坡屋顶": 2
+  },
+  "roof_sections": 87,
+  "walls": 8,
+  "courtyards": 4,
+  "faces": 12115,
+  "geometry_errors": [],
+  "photo_match_limit": "照片未逐栋定位；具体开口和屋顶类型推定，非实测复原",
+  "unit_basis": "沿用模型：米；3m/层，原CAD单位未声明"
+}

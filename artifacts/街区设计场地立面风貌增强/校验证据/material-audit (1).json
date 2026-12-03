@@ -1,0 +1,33 @@
+{
+  "shell_wall_materials_faces": {
+    "wall_warm": 150,
+    "wall_cement": 106,
+    "wall": 126,
+    "wall_brick": 88,
+    "wall_blue": 20,
+    "wall_pink": 34
+  },
+  "buildings_within_block_color_unified": true,
+  "buildings_with_cross_floor_mismatch": 0,
+  "roof_materials_in_detail_groups": {
+    "roof_flat": 258,
+    "roof_tile_red": 33,
+    "roof_metal": 125,
+    "roof_tile_dark": 56,
+    "roof_tile_light": 32
+  },
+  "opening_materials": {
+    "frame_dark": 336,
+    "door_metal": 8,
+    "pane_dark": 86,
+    "frame_white": 294,
+    "pane_warm": 141,
+    "pane": 352,
+    "door_wood": 24,
+    "door_red": 4,
+    "door_blue": 5,
+    "door_grille": 5,
+    "door": 5
+  },
+  "note": "基于保存后真实SKP回读；每栋壳体竖直墙面仅一种材质（栋内统一、栋间各异）"
+}

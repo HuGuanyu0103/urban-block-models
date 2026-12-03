@@ -1,0 +1,15 @@
+{
+  "输入文件SHA256": "dd804b38736669cec7c5b9efd38cab432133401a547f7a7035570229baf5a156",
+  "输出文件校验": {
+    "整理细化线稿预览.png": "0fea0e5f9f508f3816e1585db03f6833f3b3f748052ea37fedb32b47b9f39601",
+    "街区整理细化说明.md": "50556f7d413dcd2fb3cde266dba5e686cef3daf55fc53291991cd3a9cd4ebbbf",
+    "整理细化范围核对.png": "ed76d38dc592f7a51255ecf8480684848e66899bfb8ab7f8d18ce29ce9db6ac9",
+    "整理细化记录.json": "2a25e1bdf9dc739b5b63ef3ee52a96662d62a47eea2f0c73311bda4eaf71ede7",
+    "最终核验.json": "3789b166c9fa9087163b1909423da72bdfa307cc11ae7a497bf8961705c18a80",
+    "街区整理前后对比.png": "c16dc642a963bb8684cfacf87cb8f24609eda94c18d040b7e082a142f6c0519e",
+    "街区线稿整理与细化.dwg": "6c047f060c43085e083a1bba1ebb3339293456d8198a07d065c82fb2c485c8e5",
+    "街区线稿整理与细化.dxf": "110f2651381efc11793d222624c4d5cf247a8d7f6c5625e40bfe05f28d058909",
+    "用户原始线稿.dwg": "dd804b38736669cec7c5b9efd38cab432133401a547f7a7035570229baf5a156"
+  },
+  "状态": "完成（场地细节按合理性假设）"
+}

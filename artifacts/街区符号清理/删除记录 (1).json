@@ -1,0 +1,5412 @@
+{
+  "删除实体数": 898,
+  "主图删除数": 193,
+  "块内删除数": 705,
+  "删除分类": {
+    "材质填充对象": 3,
+    "铺底草地填充符号": 501,
+    "四边形棚房内部交叉对角线": 16,
+    "建筑轮廓内部斜线符号": 352,
+    "建筑四边形分格中的斜线": 26
+  },
+  "主图删除分类": {
+    "材质填充对象": 3,
+    "铺底草地填充符号": 112,
+    "四边形棚房内部交叉对角线": 4,
+    "建筑轮廓内部斜线符号": 48,
+    "建筑四边形分格中的斜线": 26
+  },
+  "删除记录": [
+    {
+      "handle": "EF4E",
+      "type": "HATCH",
+      "space": "*Model_Space",
+      "reason": "材质填充对象"
+    },
+    {
+      "handle": "EF50",
+      "type": "HATCH",
+      "space": "*Model_Space",
+      "reason": "材质填充对象"
+    },
+    {
+      "handle": "F120",
+      "type": "HATCH",
+      "space": "*Model_Space",
+      "reason": "材质填充对象"
+    },
+    {
+      "handle": "2DA9B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DA9C",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DA9F",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA0",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA1",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA2",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA3",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA4",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA5",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA6",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA7",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA8",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAA9",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAAA",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAAB",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAAC",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAAD",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAAE",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAAF",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB0",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB1",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB2",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB3",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB4",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB5",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB6",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB7",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB8",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAB9",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DABA",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DABB",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DABC",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DABD",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DABE",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DABF",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAC0",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAC1",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAC2",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2DAC3",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E64B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E6CA",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E6F2",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E6F3",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E6FD",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E70B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E70C",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E70D",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E70E",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E70F",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E717",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E718",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E71B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E71C",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E71D",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E71E",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E795",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E796",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E797",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E798",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E7B6",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E7E8",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E7E9",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E7EA",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2E7EB",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "2EDAB",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "2EDAF",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "2EDBB",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "2EDBF",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "2F17D",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30BA9",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30BCC",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30BF0",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30BF8",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30C4C",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30C94",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30C98",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30C9C",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CA0",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CA4",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CA8",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CAC",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CB4",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CB8",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CBC",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CC0",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CC4",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CC8",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CCC",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CDC",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CE0",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CE4",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CE8",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CEC",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CF0",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CF4",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CF8",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30CFC",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D00",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D04",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D08",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D0C",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D10",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D14",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D18",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D1C",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D20",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D24",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D28",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D68",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D6C",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D70",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D74",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D7C",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30D84",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30FD2",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "30FE0",
+      "type": "POLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "357CB",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357CD",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357CF",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357D1",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357D5",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357D7",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357D9",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357DD",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357E1",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357E3",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357E5",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357E9",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357EB",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357ED",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357EF",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357F1",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357F3",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357F5",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357F9",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357FB",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "357FF",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35803",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35807",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3580B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3580D",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35811",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35813",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35819",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3581B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3581D",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3581F",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35821",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35825",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35827",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35829",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3582B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3582F",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35831",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35833",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35837",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3583B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3583D",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3583F",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35843",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35847",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "35849",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3584B",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3584D",
+      "type": "INSERT",
+      "space": "*Model_Space",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "3589B",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "3589C",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358A4",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358A5",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358AD",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358AE",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358B5",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358B6",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358BD",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358BE",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358C6",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358C7",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358D7",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358D8",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358E3",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358E4",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358ED",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358EE",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358F6",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "358F7",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "35902",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "35903",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "3590E",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "3590F",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "3591A",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "3591B",
+      "type": "LWPOLYLINE",
+      "space": "*Model_Space",
+      "reason": "建筑四边形分格中的斜线"
+    },
+    {
+      "handle": "F5B",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F5C",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F5F",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F60",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F61",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F62",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F63",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F64",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F65",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F66",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F67",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F68",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F69",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F6A",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F6B",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F6C",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F6D",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F6E",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F6F",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F70",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F71",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F72",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F73",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F74",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F75",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F76",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F77",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F78",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F79",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F7A",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F7B",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F7C",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F7D",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F7E",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F7F",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F80",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F81",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F82",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "F83",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "19A2",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "19A3",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "19A4",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B04",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B05",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B06",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B0B",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B2D",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B2E",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B2F",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B30",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B31",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B32",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B33",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B34",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B35",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B36",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B37",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B38",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1B8A",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BA9",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BAA",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BAB",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BAC",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BAD",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BAE",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BAF",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB0",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB1",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB2",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB3",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB5",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB6",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB7",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB8",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BB9",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BBA",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BBB",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BBC",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BBD",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BBE",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BBF",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BC2",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BC3",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BC4",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BC5",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BC6",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BC7",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BC8",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BC9",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BCA",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BCB",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BCC",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BCD",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BCE",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BCF",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD0",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD1",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD2",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD3",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD4",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD5",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD6",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD7",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BD8",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BDB",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BDC",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BDD",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BDE",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BE1",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BE2",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BEA",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1BEB",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1C03",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1C55",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1C56",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1C57",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1C58",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1C76",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1CA8",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1CA9",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1CAA",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1CAB",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1CBB",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1D29",
+      "type": "INSERT",
+      "space": "500地形数据$144130113_124916",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "1D4B",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "20D3",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "20D7",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "226B",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "226F",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "227B",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "227F",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "236B",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "236F",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "2635",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "2639",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "263D",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4069",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "407C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4080",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4084",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4088",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "408C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4090",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4094",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4098",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "409C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40A0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40A4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40A8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40AC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40B0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40B4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40B8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40BC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40C0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40C4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40C8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40CC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40D0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40D4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40D8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40DC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40E0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40E4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40E8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40EC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40F0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40F4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40F8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "40FC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4100",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4104",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4108",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "410C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4110",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4114",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4118",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "411C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4120",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4124",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4128",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "412C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4130",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4134",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4138",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "413C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4140",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4144",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4148",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "414C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4150",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4154",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4158",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "415C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4160",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4164",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4168",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "416C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4170",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4174",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4178",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "417C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4180",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4184",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4188",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "418C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4190",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4194",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4198",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "419C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41A0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41A4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41A8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41AC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41B0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41B4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41B8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41BC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41C0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41C4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41C8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41CC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41D0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41D4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41D8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41DC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41E0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41E4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41E8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41EC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41F0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41F4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41F8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "41FC",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4200",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4204",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4208",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "420C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4210",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4214",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4218",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "421C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4220",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4224",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4228",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "422C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4230",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4234",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4238",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "423C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4240",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4244",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4248",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "424C",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4250",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4492",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "44A0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130113_124916",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "4558",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4D9A",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4D9D",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4D9F",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4DA0",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4DA1",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4DA2",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4DC8",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4DC9",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "4DCA",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53A7",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53A8",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53A9",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53AA",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53AB",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53AC",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53AD",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53AE",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53AF",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53BA",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53BB",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53C0",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53C1",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53C2",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53C3",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53C4",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53C5",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53D2",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53D3",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53D4",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53D5",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53E0",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53E1",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53E2",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53F1",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53F2",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53F3",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53F5",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53F6",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53F7",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53F8",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53F9",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53FA",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "53FB",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "540C",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "540D",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "540E",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "540F",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5410",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5411",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5412",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5421",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5455",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5456",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "545A",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "545B",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "545C",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "545D",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "558B",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55CD",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55CE",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55CF",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55D0",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55F4",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55F5",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55F6",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55F7",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "55F8",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5603",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5605",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "560B",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "560C",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5641",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5642",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5643",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5644",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5645",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5646",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5647",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5648",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "5649",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "564A",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "564B",
+      "type": "INSERT",
+      "space": "500地形数据$144130111_124914",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "568B",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "5697",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56AB",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56CF",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56D3",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56D7",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56DB",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56EF",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56F3",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56F7",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "56FB",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "579F",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57A3",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57A7",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57AB",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57AF",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57B3",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57B7",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57BB",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57BF",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "57C3",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "5813",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "5817",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "581B",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "581F",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "5823",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "5857",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "587B",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "587F",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "5893",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "58A7",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "58AB",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "58AF",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "58B3",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "58C7",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "58CB",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "58CF",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "6F2E",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "6F44",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "6F48",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "70E0",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130111_124914",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "7D7D",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7D7E",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7D7F",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7D80",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7D81",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7D82",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7D83",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7D84",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7D85",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD1",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD2",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD3",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD4",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD5",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD6",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD7",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD8",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FD9",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FDA",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FDB",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FDC",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FDD",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FDE",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FDF",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FE0",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FE1",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FE2",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FE3",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FE4",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FF3",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FF4",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FF5",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FF6",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FF7",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FF8",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FF9",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FFA",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FFB",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FFC",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FFD",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FFE",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "7FFF",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8000",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8001",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8002",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8003",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8004",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8005",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8006",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8007",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8008",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8009",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "800A",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "800B",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "800C",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "800D",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "800E",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "800F",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8010",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8011",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8012",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8013",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8014",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8015",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8016",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8017",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8018",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8019",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "801A",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "801B",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "801C",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "801D",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "801E",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "801F",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8020",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8021",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8022",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8023",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8024",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8025",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8026",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8027",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8207",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8208",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8209",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "820A",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "820B",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "820C",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "820D",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "820E",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "820F",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8210",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8211",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "824E",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8255",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8256",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "826F",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8270",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8272",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8273",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8274",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8275",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8276",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8277",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8278",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8279",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "827A",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "827B",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "827C",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "827D",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "827E",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "827F",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8280",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8281",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8282",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8283",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8284",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8285",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8286",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8287",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "828C",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "828D",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "82EA",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "82EB",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "82F2",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "82F3",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "82FF",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8476",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8485",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8486",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8487",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8488",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8489",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "848A",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "848B",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "848C",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "848D",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8494",
+      "type": "INSERT",
+      "space": "500地形数据$144130114_124917",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "8633",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A259",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A262",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A266",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A26A",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A26E",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A272",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A276",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A27A",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A27E",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A282",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A286",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A28E",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A292",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A296",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A29A",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A29E",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2A2",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2A6",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2AA",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2AE",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2B2",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2B6",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2BA",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2BE",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2C2",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2C6",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2CA",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2CE",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2D2",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2D6",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2DA",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2DE",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "A2E2",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130114_124917",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "AD20",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD21",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD22",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD23",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD35",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD36",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD37",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD38",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD39",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD3A",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD3B",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD3C",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD3D",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "AD3E",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B59D",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B59E",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B59F",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5A0",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5A1",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5A2",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5A3",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5A4",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5A5",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5A6",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5E4",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5E5",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5E6",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5E7",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B5E8",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "B625",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B629",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B62D",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B631",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B635",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B661",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B675",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B679",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B699",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B6AD",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B6B1",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B709",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B70D",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B711",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B715",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B719",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B71D",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B731",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B735",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B739",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B76D",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B779",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B77D",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B781",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B785",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B791",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B795",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B799",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B79D",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7A1",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7A5",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7A9",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7AD",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7B1",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7B5",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7B9",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7BD",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7C5",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7C9",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7CD",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7D1",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7D5",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7D9",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7DD",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7E1",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7E5",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B7E9",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B805",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "B809",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "BBF9",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "BBFD",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "BC01",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "BC05",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "BC09",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "BC21",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "BC35",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "BC41",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "BC45",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "BC75",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "BC79",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "四边形棚房内部交叉对角线"
+    },
+    {
+      "handle": "BC7D",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "C7D4",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "C7D8",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "C7F9",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "C88B",
+      "type": "POLYLINE",
+      "space": "500地形数据$144130112_124915",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "C8B8",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C8B9",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C8BA",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C8BB",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C973",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C974",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C975",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C976",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C977",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "C978",
+      "type": "INSERT",
+      "space": "500地形数据$144130112_124915",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "DE3E",
+      "type": "INSERT",
+      "space": "500地形数据$146130334_125069",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "DEA4",
+      "type": "INSERT",
+      "space": "500地形数据$146130334_125069",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "DEA5",
+      "type": "INSERT",
+      "space": "500地形数据$146130334_125069",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "DEA6",
+      "type": "INSERT",
+      "space": "500地形数据$146130334_125069",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "DEA9",
+      "type": "INSERT",
+      "space": "500地形数据$146130334_125069",
+      "reason": "铺底草地填充符号"
+    },
+    {
+      "handle": "DFF7",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "DFFB",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "DFFF",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E003",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E007",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E03B",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E043",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E063",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E067",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E06B",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E06F",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E073",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E077",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E07B",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E07F",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E083",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E087",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E08B",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E08F",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E093",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E097",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E09B",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E09F",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E0A3",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E0A7",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E0AB",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E0BF",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E0C3",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E10F",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E113",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E117",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E133",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E137",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E14B",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E14F",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E153",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E157",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E15B",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E15F",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E163",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E167",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "E16B",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    },
+    {
+      "handle": "EC19",
+      "type": "POLYLINE",
+      "space": "500地形数据$146130334_125069",
+      "reason": "建筑轮廓内部斜线符号"
+    }
+  ],
+  "主图处理前实体数": 3813,
+  "主图处理后实体数": 3620,
+  "说明": "删除铺底草地填充及 HATCH 填充，删除建筑内部斜线和新增四边形分格斜线；保留外轮廓、绿地边界、乔木、道路和非斜向分格。"
+}

@@ -1,0 +1,56 @@
+{
+  "target_buildings": 41,
+  "boundary_overlap_buildings_unchanged": 5,
+  "surrounding_buildings_unchanged": 118,
+  "counts": {
+    "windows": 579,
+    "doors": 51,
+    "canopies": 46,
+    "shopfronts": 5,
+    "stairs": 5
+  },
+  "roof_types": {
+    "平屋顶": 39,
+    "双坡屋顶": 46,
+    "四坡屋顶": 2
+  },
+  "roof_materials": {
+    "roof_flat": 39,
+    "roof_tile_red": 8,
+    "roof_metal": 18,
+    "roof_tile_dark": 14,
+    "roof_tile_light": 8
+  },
+  "roof_sections": 87,
+  "wall_materials": {
+    "wall_warm": 13,
+    "wall_cement": 15,
+    "wall": 16,
+    "wall_brick": 14,
+    "wall_blue": 1,
+    "wall_pink": 4
+  },
+  "window_styles": {
+    "old_wood": 86,
+    "pvc_curtain": 67,
+    "grille": 199,
+    "grille_white": 74,
+    "pvc": 153
+  },
+  "door_styles": {
+    "door_metal": 8,
+    "door_wood": 19,
+    "door_red": 4,
+    "door_blue": 5,
+    "door_grille": 5,
+    "shopfront": 5,
+    "wood": 5
+  },
+  "cement_patches": 35,
+  "walls": 8,
+  "courtyards": 4,
+  "faces": 18805,
+  "geometry_errors": [],
+  "photo_match_limit": "照片未逐栋定位；立面材质混搭、门窗形式与瓦面色为风貌推定，非实测复原",
+  "unit_basis": "沿用模型：米；3m/层，原CAD单位未声明"
+}

@@ -1,0 +1,14 @@
+{
+  "protected_buildings_unchanged": 46,
+  "ground_groups_match_original": 22,
+  "original_faces_edges_transforms_materials_unchanged": true,
+  "previous_roofs_and_facades_unchanged": true,
+  "modified_instances": 43,
+  "added_windows_readback": 608,
+  "invalid_faces": [],
+  "protected_intrusions": [],
+  "missing_added_panes": [],
+  "checked_wall_floors": 3692,
+  "blank_exposed_wall_floors": 0,
+  "rendering_options_match_original": true
+}
