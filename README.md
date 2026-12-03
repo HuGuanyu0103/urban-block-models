@@ -6,7 +6,14 @@
 
 本项目保存 276 个原始产物文件，包含 DWG、DXF、SKP、预览图片、ZIP 交付包、CSV 清单和 JSON 校验证据；保留各阶段目录、文件名及恢复时已有的同名副本。
 
-## 最新版入口
+## 最新版模型 · 2026-12-03
+
+**状态：最新版｜版本编号：2026-12-03｜标注日期：2026 年 12 月 3 日**
+
+本次对话最后一次交付的模型为「街区设计场地立面风貌增强模型.skp」，现标注为最新版。该版包含楼栋立面颜色统一与屋顶形式复核后的最终修订。
+
+- [最新版发布与下载](https://github.com/HuGuanyu0103/urban-block-models/releases/tag/model-2026-12-03)
+- [最新版标注记录](%E6%9C%80%E6%96%B0%E6%A8%A1%E5%9E%8B.json)
 
 - [设计场地立面风貌增强模型（SKP）](artifacts/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA%E6%A8%A1%E5%9E%8B.skp)
 - [完整交付包（ZIP）](artifacts/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA%E4%BA%A4%E4%BB%98.zip)
@@ -29,7 +36,7 @@
 | [街区周边建筑细化](artifacts/%E8%A1%97%E5%8C%BA%E5%91%A8%E8%BE%B9%E5%BB%BA%E7%AD%91%E7%BB%86%E5%8C%96/) | 周边建筑屋面、立面与门窗 | [说明](artifacts/%E8%A1%97%E5%8C%BA%E5%91%A8%E8%BE%B9%E5%BB%BA%E7%AD%91%E7%BB%86%E5%8C%96/%E8%A1%97%E5%8C%BA%E5%91%A8%E8%BE%B9%E5%BB%BA%E7%AD%91%E7%BB%86%E5%8C%96%E8%AF%B4%E6%98%8E.md) |
 | [街区补窗修订](artifacts/%E8%A1%97%E5%8C%BA%E8%A1%A5%E7%AA%97%E4%BF%AE%E8%AE%A2/) | 补齐遗漏楼层窗户及修正预览颜色 | [说明](artifacts/%E8%A1%97%E5%8C%BA%E8%A1%A5%E7%AA%97%E4%BF%AE%E8%AE%A2/%E8%A1%97%E5%8C%BA%E8%A1%A5%E7%AA%97%E4%BF%AE%E8%AE%A2%E8%AF%B4%E6%98%8E.md) |
 | [街区设计场地建筑风貌细化](artifacts/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E5%BB%BA%E7%AD%91%E9%A3%8E%E8%B2%8C%E7%BB%86%E5%8C%96/) | 设计场地门窗、院墙、院落与屋面 | [说明](artifacts/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E5%BB%BA%E7%AD%91%E9%A3%8E%E8%B2%8C%E7%BB%86%E5%8C%96/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E5%BB%BA%E7%AD%91%E9%A3%8E%E8%B2%8C%E7%BB%86%E5%8C%96%E8%AF%B4%E6%98%8E.md) |
-| [街区设计场地立面风貌增强](artifacts/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA/) | 楼栋立面材质、屋顶与门窗形式增强 | [说明](artifacts/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA%E8%AF%B4%E6%98%8E.md) |
+| [街区设计场地立面风貌增强（最新版 · 2026-12-03）](artifacts/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA/) | 楼栋立面材质、屋顶与门窗形式增强 | [说明](artifacts/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA/%E8%A1%97%E5%8C%BA%E8%AE%BE%E8%AE%A1%E5%9C%BA%E5%9C%B0%E7%AB%8B%E9%9D%A2%E9%A3%8E%E8%B2%8C%E5%A2%9E%E5%BC%BA%E8%AF%B4%E6%98%8E.md) |
 
 ## 打开与编辑
 
